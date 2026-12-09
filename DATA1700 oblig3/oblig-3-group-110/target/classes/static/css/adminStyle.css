@@ -1,0 +1,45 @@
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 8px;
+}
+
+tr:nth-child(even) {
+    background-color: #dddddd;
+}
+
+#topLineButton {
+    display: inline-table;
+    float: right;
+}
+
+#topLineText {
+    display: inline-table;
+    float: left;
+}
+
+form {
+    max-width: 1500px;
+    padding: 20px;
+}
+
+.navbar {
+    padding: 15px 5px;
+    max-width: 700px;
+}
+
+.navbar a {
+    padding: 10px 10px;
+    color: black;
+    text-decoration: none; 
+}
+
+.navbar a:hover {
+    background-color: #2c2674;
+    text-decoration: none;
+}

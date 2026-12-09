@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin, Study Clicker</title>
+    <link href="../css/adminStyle.css" rel="stylesheet">
+    <link href="../css/bootstrap.css" rel="stylesheet" />
+    <script type="module" src="../js/adminScript.js"></script>
+
+</head>
+<body>
+    <nav id="navigation" class="navbar">
+        <la>
+            <a href="../index.html"> DATA1700 Clicker </a>
+            <a href="index.html"> Admin </a>
+        </la>
+    </nav>
+    <h1> ADMIN View</h1>
+    <form>
+        <b id="topLineText">Upgrades</b><input type="button" id="topLineButton" name="createUpgradeBtn" value="Create Upgrade">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Cost</th>
+                    <th>Title</th>
+                    <th>CPS Multiplier</th>
+                    <th>Click Multiplier</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="upgradesBody">
+
+            </tbody>
+        </table>
+    </form>
+    <br><br>
+    <form>
+        <b id="topLineText" >Auto Clickers</b><input type="button" id="topLineButton" name="createAutoClicker" value="Create Auto Clicker">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Cost</th>
+                    <th>Title</th>
+                    <th>CPS</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="autoClickersBody">
+
+            </tbody>
+        </table>
+    </form>
+</body>
+</html>
